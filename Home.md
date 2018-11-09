@@ -2,7 +2,7 @@
 
 Welcome to the Filterable-Showcase-For-Woocommerce-Products wiki!                    
 
-Filterable Showcase for Woocommerce Products is a simple widget that displays woocommerce products based on different filters. It is a very useful and applicable plugin for your store or shopping websites that work with woocommerce. The Filterable Showcase for Woocommerce Products enables you to show your products based on different filters and items. You can set the options of this widget to filter products based on their tags, their categories or their authors. It gains AJAX method for loading more products to improve the performance for your website. The Filterable Showcase for Woocommerce Products is very flexible plugin with customizable settings.                
+**Filterable Showcase for Woocommerce Products** is a simple widget that displays woocommerce products based on different filters. It is a very useful and applicable plugin for your store or shopping websites that work with woocommerce. The Filterable Showcase for Woocommerce Products enables you to show your products based on different filters and items. You can set the options of this widget to filter products based on their tags, their categories or their authors. It gains AJAX method for loading more products to improve the performance for your website. The Filterable Showcase for Woocommerce Products is very flexible plugin with customizable settings.                
 
 ## Demo             
 https://github.com/mostafa272/Filterable-Showcase-For-Woocommerce-Products/wiki/Demo           
